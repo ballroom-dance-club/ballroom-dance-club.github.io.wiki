@@ -8,3 +8,22 @@ since they have people who spend a lot more time on their docs than I did on the
 It's pretty great documentation, though you might want to mess around with a few
 things on the command line as you read so that you can fully understand what
 they're getting at.
+
+## Templates
+
+Jekyll uses a templating language called [Liquid](http://shopify.github.io/liquid/), developed by Shopify.
+Liquid lets you do things like include page fragments, use different saved layouts, and render different
+pieces of HTML based on the data available in the template.
+
+### Front matter
+
+Jekyll has a concept called "front matter", which means content that goes first in any template.
+The front matter defines things like page- or layout-specific properties. Front matter is denoted
+between two sets of dashed lines, like so:
+
+```liquid
+---
+prop_one: value_one
+prop_two: value_two
+---
+```
