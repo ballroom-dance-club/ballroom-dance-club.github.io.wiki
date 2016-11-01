@@ -27,3 +27,12 @@ prop_one: value_one
 prop_two: value_two
 ---
 ```
+
+The front matter is usually where you'll define things like your page title and description, as well
+as which layout the page will use.
+
+### Layouts
+
+Layouts are reusable HTML skeletons that you can create so you don't have to define the same HTML
+over and over again. It's especially useful if you have several different page layouts, like a landing
+page with one column and the rest of the pages with a sidebar and a content column.
