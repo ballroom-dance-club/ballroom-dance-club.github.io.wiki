@@ -18,7 +18,7 @@ Clone this repo using `git clone`
 
 ### Install Ruby dependencies
 
-The site runs on `jekyll`, which is a Ruby gem for serving
+The site runs on [Jekyll](../Jekyll), which is a Ruby gem for serving
 static websites. Specifically, the site ends up on GitHub Pages,
 so we have to install all the dependencies for GitHub Pages.
 
