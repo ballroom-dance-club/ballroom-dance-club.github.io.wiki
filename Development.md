@@ -11,3 +11,30 @@ Install [homebrew](http://brew.sh/) so you can install a bunch of other tools a 
 ### RVM
 
 Install [RVM](https://rvm.io/) so you can easily create a Ruby environment specifically for the website without polluting the system's Ruby.
+
+### Repo
+
+Clone this repo using `git clone`
+
+### Install Ruby dependencies
+
+The site runs on `jekyll`, which is a Ruby gem for serving
+static websites. Specifically, the site ends up on GitHub Pages,
+so we have to install all the dependencies for GitHub Pages.
+
+```shell
+$ cd /path/to/cloned/ballroom-dance-club.github.io
+
+# If you see a message from RVM complaining that a specific
+# Ruby version isn't installed, follow those instructions.
+# It may take a while to install Ruby.
+
+$ gem install bundler
+$ bundle install
+```
+
+### Serve the site
+
+```shell
+$ bundle exec jekyll serve
+```
