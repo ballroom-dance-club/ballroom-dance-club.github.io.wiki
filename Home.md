@@ -1,4 +1,4 @@
-Welcome to the ballroom-dance-club.github.io wiki! Get started by reading some of the pages below.
+Welcome to the [ballroomdance.club](ballroomdance.club) wiki! Get started by reading some of the pages below.
 
 * Learn about [Jekyll](./Jekyll), the framework on which the website is based
 * Learn [how to develop the site](./Development) so you can add or edit pages
