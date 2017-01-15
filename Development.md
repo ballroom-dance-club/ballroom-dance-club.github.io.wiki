@@ -10,7 +10,7 @@ Install [homebrew](http://brew.sh/) so you can install a bunch of other tools a 
 
 ### RVM
 
-Install [RVM](https://rvm.io/) so you can easily create a Ruby environment specifically for the website without polluting the system's Ruby.
+Install [RVM](https://rvm.io/) so you can easily create a Ruby environment specifically for the website without polluting the system's Ruby. When you first go to this repository's directory from the command line, RVM should prompt you to install the appropriate version of Ruby.
 
 ### Repo
 
