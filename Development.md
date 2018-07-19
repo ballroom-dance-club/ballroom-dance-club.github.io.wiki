@@ -14,7 +14,7 @@ Install [RVM](https://rvm.io/) so you can easily create a Ruby environment speci
 
 ### Repo
 
-Clone this repo using `git clone`
+Clone [this repo](https://github.com/ballroom-dance-club/ballroom-dance-club.github.io) using `git clone`
 
 ### Install Ruby dependencies
 
