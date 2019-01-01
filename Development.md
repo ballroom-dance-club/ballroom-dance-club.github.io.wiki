@@ -21,7 +21,7 @@ Install [RVM](https://rvm.io/) so you can easily create a Ruby environment speci
 
 ```shell
 $ cd ballroom-dance-club.github.io
-Required ruby-2.4.2 is not installed.
+Required ruby-2.5.3 is not installed.
 To install do: 'rvm install "ruby-2.5.3"'
 ```
 
