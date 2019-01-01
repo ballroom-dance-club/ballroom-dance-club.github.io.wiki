@@ -22,15 +22,15 @@ Install [RVM](https://rvm.io/) so you can easily create a Ruby environment speci
 ```shell
 $ cd ballroom-dance-club.github.io
 Required ruby-2.4.2 is not installed.
-To install do: 'rvm install "ruby-2.4.2"'
+To install do: 'rvm install "ruby-2.5.3"'
 ```
 
 Once you've run the installation command for the required Ruby version, change to a different directory and then back to the project directory again. This should cause RVM to create a _gemset_, or an isolated Ruby environment, for this project:
 
 ```shell
 $ cd ballroom-dance-club.github.io
-ruby-2.4.2 - #gemset created /Users/you/.rvm/gems/ruby-2.4.2@ballroom-dance-club
-ruby-2.4.2 - #generating ballroom-dance-club wrappers - please wait
+ruby-2.5.3 - #gemset created /Users/you/.rvm/gems/ruby-2.5.3@ballroom-dance-club
+ruby-2.5.3 - #generating ballroom-dance-club wrappers - please wait
 ```
 
 You can check for sure that this worked by listing the gemsets in the active Ruby version:
@@ -38,7 +38,7 @@ You can check for sure that this worked by listing the gemsets in the active Rub
 ```shell
 $ rvm gemset list
 
-gemsets for ruby-2.4.2 (found in /Users/you/.rvm/gems/ruby-2.4.2)
+gemsets for ruby-2.5.3 (found in /Users/you/.rvm/gems/ruby-2.5.3)
    (default)
 => ballroom-dance-club
    global
